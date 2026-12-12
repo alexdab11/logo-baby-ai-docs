@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /ip-audit.html
+Disallow: /reports/

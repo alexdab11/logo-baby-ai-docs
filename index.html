@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Baby AI — Детский голосовой ИИ-собеседник (0+)</title>
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-light: #EEF2FF;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --bg: #F9FAFB;
+      --card: #FFFFFF;
+      --border: #E5E7EB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 24px 16px; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 30px; font-weight: 800; margin-bottom: 12px; color: #111827; }
+    .subtitle { font-size: 16px; color: var(--muted); max-width: 640px; margin: 0 auto 20px; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: #E0E7FF; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    h2 { font-size: 20px; font-weight: 700; margin-bottom: 16px; color: #111827; }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .feature-item {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .feature-title { font-weight: 700; font-size: 16px; margin-bottom: 6px; color: #111827; }
+    .feature-desc { font-size: 14px; color: var(--muted); }
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .doc-link {
+      display: block;
+      padding: 16px;
+      background: var(--primary-light);
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1px solid #C7D2FE;
+      transition: background 0.2s;
+    }
+    .doc-link:hover { background: #E0E7FF; }
+    .doc-link span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); margin-top: 4px; }
+    .requisites p { margin-bottom: 8px; font-size: 15px; }
+    footer { text-align: center; font-size: 13px; color: var(--muted); padding: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Возрастная категория 0+ • Без рекламы</div>
+      <h1>Logo Baby AI</h1>
+      <p class="subtitle">Интерактивный голосовой ИИ-помощник для детей от 2 до 8 лет: запуск речи, развитие словарного запаса, 608 развивающих карточек (включая 33 буквы русского алфавита и 100 чисел) и добрые персонажи.</p>
+      <nav>
+        <a href="#features">О приложении</a>
+        <a href="#guide">Инструкция для родителей</a>
+        <a href="#roadmap">Планы развития</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="offer.html">Публичная оферта</a>
+        <a href="#requisites">Реквизиты и поддержка</a>
+      </nav>
+    </header>
+
+    <section id="features" class="card">
+      <h2>Возможности приложения</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-title">🎙 Живой диалог с ИИ</div>
+          <div class="feature-desc">Персонажи (Совёнок Ухти, Робот Ники, Мишка Тедди, Единорожка Искорка) отвечают короткими фразами, подстраивают темп речи под возраст ребёнка и мягко поправляют произношение.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">🃏 608 умных карточек</div>
+          <div class="feature-desc">27 тем: 33 буквы алфавита, числа с возрастной адаптацией (до 10 для малышей до 5 лет и до 100 для детей от 6 лет), а также звери, птицы, транспорт, профессии, продукты и природа для игр.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">🎲 Развивающие мини-игры</div>
+          <div class="feature-desc">«Повтори за мной», «Угадай, кто это?», «Найди лишнее» и «Опиши меня» — с голосовой проверкой ответов.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">🔒 Родительский контроль</div>
+          <div class="feature-desc">Защита входа математическим примером, история общения за 7 дней, словарь новых слов и честный поминутный баланс с накоплением остатка.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" class="card">
+      <h2>Как пользоваться приложением: инструкция для родителей</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-title">1. Настройка профиля ребёнка</div>
+          <div class="feature-desc">Нажмите на <strong>иконку профиля в левом верхнем углу</strong> и решите простой математический пример (защита от детей), чтобы открыть <strong>«Родительский экран»</strong>. В разделе <strong>«Редактировать профиль ребёнка»</strong> укажите имя, возраст и пол малыша — персонаж сразу подстроит темп речи, сложность фраз и диапазон чисел (до 10 для детей до 5 лет и до 100 с 6 лет). Пробный период (15 мин/день на 3 дня) активен сразу.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">2. Общение в режиме «Диалог»</div>
+          <div class="feature-desc">Выберите персонажа и убедитесь, что активна вкладка <strong>«Диалог»</strong>. Ребёнок <strong>нажимает на кнопку микрофона один раз</strong> и говорит: запись отправится автоматически при паузе тишины <strong>2,5 секунды</strong>, через <strong>14 секунд</strong> речи либо при повторном нажатии на кнопку. Списываются <strong>только секунды речи ребёнка</strong> (ответы персонажа бесплатны).</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">3. Игры и 608 карточек</div>
+          <div class="feature-desc">Переключитесь на вкладку <strong>«Игры»</strong> под выбором персонажа — герой предложит на выбор 4 игры с тематическими карточками: <em>«Найди лишнее»</em>, <em>«Угадай, кто это?»</em>, <em>«Повтори за мной»</em> или <em>«Опиши меня»</em>. Все <strong>608 карточек</strong> (включая 100 чисел и 33 буквы) доступны для просмотра через <strong>иконку карточек в правом верхнем углу</strong>.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">4. Магазин, промокоды и накопление минут</div>
+          <div class="feature-desc">На <strong>«Родительском экране»</strong> доступны словарь новых слов и <strong>история общения за 7 дней</strong>. Для покупки минут или ввода кода нажмите <strong>«Открыть магазин»</strong> (поле <strong>«Промокод»</strong> находится внизу). При своевременном продлении подписки неизрасходованные минуты <strong>не сгорают и копятся на балансе</strong>; при пропуске срока оплаты остаток минут подписки обнуляется.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="card">
+      <h2>Ближайшие обновления и развитие проекта</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-title">🗣 Специализированные логопедические тренажёры</div>
+          <div class="feature-desc">Мы регулярно дополняем приложение методическими речевыми упражнениями. В ближайших обновлениях появятся интерактивные модули для постановки и автоматизации сложных звуков (например, серия игровых повторений из 10–15 слов на звук «Р», шипящие и свистящие), где персонаж шаг за шагом помогает ребёнку добиваться более чёткого произношения.</div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-title">🧠 Улучшение распознавания детской речи</div>
+          <div class="feature-desc">Мы развиваем технологии адаптации голосового ИИ под особенности детской фонетики, чтобы персонажи ещё точнее понимали малышей на этапе запуска речи. Сбор обезличенных аудиофрагментов для обучения моделей проводится исключительно с отдельного добровольного согласия родителей в полном соответствии со 152-ФЗ.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Правовая информация и документы</h2>
+      <div class="docs-grid">
+        <a href="privacy.html" class="doc-link">
+          Политика конфиденциальности (152-ФЗ)
+          <span>Порядок обработки, локализации и защиты данных</span>
+        </a>
+        <a href="offer.html" class="doc-link">
+          Публичная оферта и соглашение
+          <span>Тарифы, списание и накопление минут, возврат</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="requisites" class="card requisites">
+      <h2>Реквизиты и служба поддержки</h2>
+      <p><strong>Правообладатель и разработчик:</strong> ИП Дабалаев Александр Сергеевич</p>
+      <p><strong>ИНН:</strong> 032616671305 | <strong>ОГРНИП:</strong> 326030000070301</p>
+      <p><strong>Адрес регистрации: </strong>670000, Россия, Республика Бурятия, г. Улан-Удэ, пер. Грачевский, д. 45</p>
+      <p><strong> Банковские реквизиты: </strong>Р/с 40802810611560001341 в АО «АЛЬФА-БАНК», БИК 044525593, К/с 30101810200000000593</p>
+      <p><strong>Электронная почта (техподдержка и юридические вопросы): </strong>logo-baby-ai@yandex.ru</p>
+      <p><strong>Телефон для связи: </strong>+7 (902) 4506910</p>
+      <p><strong>Режим работы поддержки: </strong>Пн–Пт с 10:00 до 19:00 (МСК), средний срок ответа — до 48 часов.</p>
+      <p><strong>Удаление аккаунта и данных: </strong>для полного удаления учётной записи и всех связанных данных направьте запрос на logo-baby-ai@yandex.ru с указанием Email аккаунта и ID устройства (из раздела «Тех Поддержка»). Данные удаляются в течение 10 рабочих дней.</p>
+      <p><strong>© 2026 ИП Дабалаев Александр Сергеевич. Все права защищены.</p>
