@@ -79,13 +79,13 @@
     #guide .features-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: auto;
       gap: 20px;
       align-items: stretch;
     }
     @media (max-width: 768px) {
       #guide .features-grid { grid-template-columns: 1fr; }
     }
-    #guide .feature-item, #features .feature-item { height: 100%; }
     #guide .feature-item p, #features .feature-item p, .feature-desc {
       text-align: justify;
       hyphens: auto;
